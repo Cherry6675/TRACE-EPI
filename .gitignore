@@ -1,0 +1,37 @@
+# Data (public datasets are downloaded from their original sources)
+data/
+Data/
+*.csv
+*.xlsx
+*.tsv
+
+# Experimental results and artifacts (released together with the paper)
+results/
+Predict_Result/
+best_model/
+paper_outputs/
+analysis_assets/
+*.pt
+*.pth
+*.pkl
+*.log
+
+# Manuscript (kept private until publication)
+paper/
+*_中文稿/
+Main.tex
+Main.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-win/
+venv/
+.uv-*
+.pnpm-store/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

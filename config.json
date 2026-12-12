@@ -1,0 +1,68 @@
+{
+  "split_seed": 42,
+  "validation_split_seeds": [
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "walk_seed": 20260714,
+  "walk_steps": 8,
+  "walkers": 256,
+  "lazy_stay_probability": 0.5,
+  "pna_hidden": 64,
+  "pna_layers": 2,
+  "ppi_embedding": 128,
+  "temporal_dilations": [
+    1,
+    2,
+    4
+  ],
+  "temporal_channels": 32,
+  "gene_embedding": 64,
+  "location_embedding": 256,
+  "fusion_input": 448,
+  "fusion_hidden": [
+    128,
+    128,
+    256,
+    256,
+    512,
+    512,
+    1024,
+    1024,
+    512,
+    512,
+    256,
+    256,
+    128,
+    128
+  ],
+  "branch_optimizer": "AdamW",
+  "branch_lr": 0.001,
+  "branch_weight_decay": 0.0001,
+  "fusion_optimizer": "Adam",
+  "fusion_lr": 0.01,
+  "fusion_weight_decay": 0,
+  "branch_epochs": 50,
+  "fusion_epochs": 30,
+  "patience": 10,
+  "tabular_batch_size": 64,
+  "ppi_batch": "full graph",
+  "dropout": {
+    "ppi": 0.2,
+    "gene": 0.2,
+    "localization": 0.25,
+    "fusion": 0.5
+  },
+  "checkpoint": "highest validation ROC AUC",
+  "threshold": "highest validation F1; 0.05 to 0.95, step 0.01"
+}
